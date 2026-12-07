@@ -1,5 +1,10 @@
 # Repository operating rules
 
+## Checkpoint 1 publication — 7 December 2026
+
+The user explicitly requested uploading the Checkpoint 1 materials to the established GitHub repository. This authorizes the curated publication commit and push, not email or meeting scheduling. The review entry is `review/current/scale_transfer_checkpoint1_20261124/README.md`. It contains the completed 23-acquisition inventory, Wang reconstruction, alignment and support audits. The draft strict footprint implementation retains zero support in all 23 acquisitions; the alternative denominator is not adopted. No new cooling models or validation acquisitions have run. Checkpoint 1 must resolve the geographic coverage and contributor-matching definitions before fitting. The new discussion draft is `docs/v2/v6_2/execution/scale_transfer_20261124/analysis_protocol.yml`. Preserve all historical results and access records. Public exports omit local credentials, private correspondence, raw imagery and large arrays; full ECOSTRESS reruns require local inputs.
+
+
 ## Current advisor Step 3 — 26 October 2026
 
 The user explicitly requested “do step 3” of the latest advisor's Section 7. The original-population Phoenix shortwave model from Step 2 generated seven individual 95% prediction intervals before other-year outcome access. The dated note, exact training/target/prediction files and supporting source were committed locally in a separate checkout of the established CanopyCooling repository: `d33734b1fdf88860f827d680ba57900c965b0519` on `advisor-step3-20261026`. Committed bytes were verified before the first archived estimate read. This is the required Step 3 commit, authorized by that step; no push or external sending occurred. The older dirty local repository and exported workspace history were preserved.

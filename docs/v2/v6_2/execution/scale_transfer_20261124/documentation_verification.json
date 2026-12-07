@@ -1,0 +1,19 @@
+{
+  "sources_preserved": true,
+  "python_syntax": "PASS",
+  "local_packet_links": "PASS",
+  "active_and_draft_yaml": "PASS",
+  "benchmark_figure_visual_review": "PASS",
+  "published_supplement_table_pages_visually_checked": [
+    7,
+    8,
+    11
+  ],
+  "secret_files_excluded": true,
+  "geometry_update_cross_document_checks": "PASS",
+  "post_view_predictor_audit": "PASS",
+  "checkpoint1_readiness_cross_document_checks": "PASS",
+  "strict_footprint_failure_explicit": true,
+  "alternative_unadopted": true,
+  "limited_alignment_temperature_access_documented": true
+}

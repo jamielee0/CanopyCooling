@@ -1,0 +1,147 @@
+protocol_id: scale_transfer_20261124
+status: checkpoint_1_preparation_checks_complete_footprint_decision_required
+date_local: '2026-11-24'
+population:
+  existing_acquisitions: 23
+  phoenix: 18
+  atlanta: 5
+  all_existing_outcomes_previously_examined: true
+  historical_2023_pilot_unchanged: true
+  new_validation_acquisitions: []
+outcome:
+  variable: LST_K
+  cooling_efficiency: minus_0.1_times_canopy_fraction_coefficient
+  units: K_per_10_percentage_points
+  retain_zero_negative_and_nonsignificant: true
+canopy:
+  product: USFS_Science_TCC_v2025.6
+  years:
+  - 2019
+  - 2020
+  - 2021
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  definition: median_of_seven_valid_annual_cover_fractions
+  inherited_stability_rule: maximum_minus_minimum_le_15_percentage_points
+  native_cell_requires_complete_stable_coverage: true
+  acquisition_year_matched: false
+quality:
+  collection: ECO_L2T_LSTE.002
+  geolocation:
+  - best
+  - good
+  view_zenith_absolute_max_deg: 25
+  require_pixel_geometry_mapping: true
+  noisy_interval_excluded_inclusive:
+  - '2025-05-15'
+  - '2025-07-01'
+  preserve_historical_cloud_QC_water_and_ownership_rules: true
+  mission_obstruction_advisories_must_be_reconciled: true
+  native_pixel_geometry_verified_acquisitions: 23
+grid:
+  phoenix_epsg: 32612
+  atlanta_epsg: 32616
+  origin_m:
+  - 0
+  - 0
+  square_sides_m:
+  - 70
+  - 210
+  - 420
+  - 840
+  - 1680
+  - 2520
+  aggregation: exact_projected_source_footprint_intersection_area_weights
+  interpolate_temperature: false
+  source_ownership: preserve_exclusive_native_cell_ownership
+  valid_area_minimum_fraction: 0.9
+  valid_area_denominator: whole_target_square_area
+  common_footprint: iterative_intersection_of_retained_grid_supports_until_source_support_stabilizes
+  empty_common_support: report_unavailable_without_relaxing_rules
+  tested_common_footprint_result: zero_support_all_23_acquisitions
+  empirical_release_allowed: false
+  denominator_option_adopted: false
+  denominator_option_results: deliverables/Scale_Transfer_Checkpoint1_20261124/footprint_denominator_option.csv
+models:
+  canopy_only: LST_K ~ intercept + canopy_fraction
+  controlled: LST_K ~ intercept + canopy_fraction + low_vegetation_fraction + bare_fraction
+    + impervious_fraction + building_fraction + distance_to_water + elevation
+  unit_weights: equal_retained_aggregation_units
+  block_intercepts: false
+  native_design_audit: all_23_full_rank_8_of_8
+  rank_deficient_aggregated_fit: unavailable_no_automatic_term_removal
+  VPD_role: descriptive_only
+power_law:
+  formula: CE = k * side_length_m ** beta
+  objective: unweighted_least_squares_in_original_CE_units
+  cooling_amplitude_minimum: 0
+  exponent_restriction: none
+  negative_observations: retain
+  log_transform_CE: false
+  zero_amplitude: exponent_unidentified_and_report_fit_failure_for_exponent
+  training_scales_m:
+  - 210
+  - 420
+  - 840
+  target_scales_m:
+  - 1680
+  - 2520
+  baseline: unchanged_CE_at_840m
+contrasts:
+  primary_scale_difference_m:
+  - 2520
+  - 70
+  secondary_adjacent_scale_differences: true
+  model_difference: controlled_minus_canopy_only_at_each_scale
+  temporal_primary: controlled_at_420m
+  morning_hours: '[09:00,12:00)'
+  midday_hours: '[12:00,14:00)'
+  afternoon_hours: '[14:00,18:00)'
+temporal_splits:
+  target: afternoon_date
+  training_exclusion: all_observations_from_target_local_date
+  city_and_year_matched: true
+  seasonal_window: June_September_restricted_to_months_with_both_morning_and_afternoon_support_in_same_city_year
+  training_target_month_support_required: true
+  screening_floor_distinct_morning_dates: 5
+  screening_floor_distinct_afternoon_dates: 5
+  current_23_eligible_city_year_sets: []
+  footprints: fixed_common_native_footprint_per_eligible_city_year_comparison_set
+  baselines:
+  - training_morning_mean
+  - training_all_time_mean
+  errors:
+  - prediction_minus_observed_bias
+  - mean_absolute_error
+  - paired_difference_of_absolute_errors
+  shortwave_adjustment: not_primary_no_automatic_shortwave_ratio
+uncertainty:
+  primary_spatial_block_m: 5000
+  key_contrast_sensitivity_block_m: 8000
+  replicates: 2000
+  seed: 20261124
+  spatial_ownership: aggregation_unit_centroid_in_fixed_physical_block_grid
+  shared_draws_across_scales_models_dates: true
+  aggregation_units_spanning_blocks: whole_unit_assigned_by_centroid_never_split_as_independent_observations
+  temporal_sampling_unit: whole_local_date
+  failed_draws: record_without_replacement_or_term_removal
+checkpoint_1_remaining:
+- resolve_valid_area_denominator_and_exact_contributor_requirement
+- record_agreed_footprint_specification_before_fitting
+- review_other_grid_canopy_formula_and_date_split_choices
+checkpoint_2:
+  expansion_selected: false
+  criteria: missing_coverage_and_uncertainty_not_effect_direction
+  validation_city_candidates:
+  - Sacramento
+  - Baltimore
+  final_acquisition_list_and_stopping_point_before_outcomes: true
+alignment_check:
+  status: representative_check_complete_with_one_pixel_uncertainty
+  orbits:
+  - 28024
+  - 27835
+  correction_applied: false
+  thermal_access: bounded native raster windows only; no canopy fit

@@ -1,0 +1,19 @@
+{
+  "workbook_version": 2,
+  "workbook_md5": "6fbba2a814bb972579542db153316d77",
+  "source_rows": 240,
+  "cities": 2,
+  "date_curves": 20,
+  "rounding_checks_passed": 6,
+  "per_date_parameter_checks_passed": 60,
+  "per_date_parameter_checks_total": 60,
+  "weather_discrepancy_count": 17,
+  "scale_summary_discrepancy_count": 24,
+  "caveats": [
+    "Workbook contains estimates, not original imagery or fitting code.",
+    "Table S1 per-date parameters and weather, and Table S3 CE summaries checked separately. Conflicting weather/summary values are preserved, not corrected.",
+    "Sacramento Day080723 is retained in all-workbook reproduction. The paper also discusses a separate hot-day quadratic fit; not extended here.",
+    "Workbook Wind/Humidity columns differ in order between cities; read by name.",
+    "No fitted confidence bands are claimed to reproduce the published bands."
+  ]
+}

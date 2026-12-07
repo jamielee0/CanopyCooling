@@ -1,0 +1,20 @@
+{
+  "status": "PASS_FOR_COMPLETED_CHECKPOINT_COMPONENTS",
+  "historical_input_files_unchanged": 97,
+  "native_frames_verified": 23,
+  "independent_workbook_extraction_rows": 240,
+  "independent_curve_fit_reconstructions": 22,
+  "maximum_independent_parameter_difference": 4.021562124978395e-09,
+  "city_parameter_rounding_checks": 6,
+  "per_date_parameter_rounding_checks": 60,
+  "exact_geometry_joins_verified": 23,
+  "missing_geometry_arrays": 0,
+  "scientific_ECOSTRESS_fits_started": false,
+  "checkpoint_1_review_complete": false,
+  "software": {
+    "python": "3.11.15",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  }
+}

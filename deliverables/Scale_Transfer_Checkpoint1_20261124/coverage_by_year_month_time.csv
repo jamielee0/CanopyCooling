@@ -1,0 +1,17 @@
+city,year,month,solar_time_class,n_distinct_dates
+atlanta,2023,6,afternoon,1
+atlanta,2023,6,morning,3
+atlanta,2023,7,afternoon,1
+phoenix,2019,8,afternoon,1
+phoenix,2019,8,morning,1
+phoenix,2023,6,afternoon,2
+phoenix,2023,6,midday,1
+phoenix,2023,6,morning,1
+phoenix,2023,7,midday,1
+phoenix,2023,8,afternoon,2
+phoenix,2023,8,morning,2
+phoenix,2023,9,afternoon,2
+phoenix,2024,6,afternoon,1
+phoenix,2024,6,morning,1
+phoenix,2025,8,afternoon,1
+phoenix,2025,8,morning,2

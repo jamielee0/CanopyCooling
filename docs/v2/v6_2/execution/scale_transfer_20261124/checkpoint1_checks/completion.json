@@ -1,0 +1,14 @@
+{
+  "status": "CHECKS_COMPLETE_CHECKPOINT_DISCUSSION_READY",
+  "alignment_checks_complete": true,
+  "footprint_checks_complete": true,
+  "strict_rule_failed_for_all_23": true,
+  "replacement_adopted": false,
+  "new_canopy_models": 0,
+  "tests_passed": 16,
+  "figures_visually_reviewed": 3,
+  "documentation_links_and_yaml": "PASS",
+  "pending": "advisor checkpoint decision on coverage denominator and contributor matching",
+  "sent": false,
+  "committed": false
+}

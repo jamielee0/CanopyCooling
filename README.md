@@ -1,6 +1,13 @@
 # Urban canopy cooling with ECOSTRESS
 
-## Latest review for Prof. Alizadeh — 26 October 2026
+## Scale transfer Checkpoint 1 — 7 December 2026
+
+**[Start here: summary, figures and review packet](review/current/scale_transfer_checkpoint1_20261124/README.md)**
+
+The 23-acquisition inventory and Wang benchmark reconstruction are complete. All 66 printed parameter comparisons match. Representative alignment and footprint checks are documented. The proposed strict footprint construction retains zero common support, so Checkpoint 1 must resolve the coverage definition before new cooling models are fitted. The evaluated alternative is not adopted.
+
+
+## Previous review for Prof. Alizadeh — 26 October 2026
 
 **[Start here: advisor Steps 1–3, summary and deliverables](review/current/advisor_steps_1_3_20261026/README.md)** · **[Figures](review/current/advisor_steps_1_3_20261026/FIGURES.md)**
 

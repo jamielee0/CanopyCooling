@@ -1,0 +1,7 @@
+city,series,parameter,reconstructed,published,difference,matches_published_rounding,source,method
+Sacramento,all_workbook_dates_pooled,k,0.10605028117053808,0.106,5.02811705380829e-05,True,Main paper Fig. 2 inset; printed to three decimals,"unweighted nonlinear least squares, original CE per 1pp, all supplied city dates"
+Sacramento,all_workbook_dates_pooled,beta,0.06551859329915476,0.066,-0.0004814067008452466,True,Main paper Fig. 2 inset; printed to three decimals,"unweighted nonlinear least squares, original CE per 1pp, all supplied city dates"
+Sacramento,all_workbook_dates_pooled,r_squared,0.1245881397853873,0.125,-0.0004118602146127026,True,Main paper Fig. 2 inset; printed to three decimals,"unweighted nonlinear least squares, original CE per 1pp, all supplied city dates"
+Baltimore,all_workbook_dates_pooled,k,0.08797015979953533,0.088,-2.984020046466196e-05,True,Main paper Fig. 2 inset; printed to three decimals,"unweighted nonlinear least squares, original CE per 1pp, all supplied city dates"
+Baltimore,all_workbook_dates_pooled,beta,0.10197186738694838,0.102,-2.8132613051609634e-05,True,Main paper Fig. 2 inset; printed to three decimals,"unweighted nonlinear least squares, original CE per 1pp, all supplied city dates"
+Baltimore,all_workbook_dates_pooled,r_squared,0.5439211105692222,0.544,-7.888943077782873e-05,True,Main paper Fig. 2 inset; printed to three decimals,"unweighted nonlinear least squares, original CE per 1pp, all supplied city dates"

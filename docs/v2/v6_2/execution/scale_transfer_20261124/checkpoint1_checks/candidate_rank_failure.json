@@ -1,0 +1,36 @@
+{
+  "city": "phoenix",
+  "orbit": 29545,
+  "contributing_native_cells": 85170,
+  "predictor_ranges": {
+    "canopy_fraction": {
+      "minimum": 0.0,
+      "maximum": 0.28577083349227905
+    },
+    "impervious_fraction": {
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "low_vegetation_fraction": {
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "bare_fraction": {
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "building_fraction": {
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "distance_to_water": {
+      "minimum": 1.2244898080825806,
+      "maximum": 16224.455078125
+    },
+    "elevation": {
+      "minimum": 311.35430908203125,
+      "maximum": 922.724365234375
+    }
+  },
+  "action": "report controlled model unavailable; no control removed; candidate not adopted"
+}

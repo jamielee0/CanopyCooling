@@ -1,0 +1,19 @@
+city,orbit,reference_shift_east_pixels,reference_shift_south_pixels,common_shoreline_samples,mean_local_LST_gradient_K_per_native_pixel,interpretation
+phoenix,28024,-1,-1,290,2.523596881203698,descriptive edge diagnostic; not a registration estimator or pass rule
+phoenix,28024,0,-1,290,2.552682532045764,descriptive edge diagnostic; not a registration estimator or pass rule
+phoenix,28024,1,-1,290,2.4762214018311686,descriptive edge diagnostic; not a registration estimator or pass rule
+phoenix,28024,-1,0,290,2.3335848248881708,descriptive edge diagnostic; not a registration estimator or pass rule
+phoenix,28024,0,0,290,2.3597240642574215,descriptive edge diagnostic; not a registration estimator or pass rule
+phoenix,28024,1,0,290,2.3232346038575544,descriptive edge diagnostic; not a registration estimator or pass rule
+phoenix,28024,-1,1,290,1.8805018820160395,descriptive edge diagnostic; not a registration estimator or pass rule
+phoenix,28024,0,1,290,1.8673516850328473,descriptive edge diagnostic; not a registration estimator or pass rule
+phoenix,28024,1,1,290,1.9119028793960187,descriptive edge diagnostic; not a registration estimator or pass rule
+atlanta,27835,-1,-1,2474,1.244508446830324,descriptive edge diagnostic; not a registration estimator or pass rule
+atlanta,27835,0,-1,2474,1.2091640745146144,descriptive edge diagnostic; not a registration estimator or pass rule
+atlanta,27835,1,-1,2474,1.1662082767072248,descriptive edge diagnostic; not a registration estimator or pass rule
+atlanta,27835,-1,0,2474,1.2861976880615233,descriptive edge diagnostic; not a registration estimator or pass rule
+atlanta,27835,0,0,2474,1.2382816494408098,descriptive edge diagnostic; not a registration estimator or pass rule
+atlanta,27835,1,0,2474,1.1683071165544108,descriptive edge diagnostic; not a registration estimator or pass rule
+atlanta,27835,-1,1,2474,1.255849479032388,descriptive edge diagnostic; not a registration estimator or pass rule
+atlanta,27835,0,1,2474,1.2197666509921297,descriptive edge diagnostic; not a registration estimator or pass rule
+atlanta,27835,1,1,2474,1.152330714156504,descriptive edge diagnostic; not a registration estimator or pass rule

@@ -1,0 +1,10 @@
+{
+  "review_complete": true,
+  "inspected_images": {
+    "deliverables/Scale_Transfer_Checkpoint1_20261124/alignment_phoenix.png": "05afae56d3ddf102e9679dda374f5a6993eeab8f41975dfcc5843750fc9e5bf8",
+    "deliverables/Scale_Transfer_Checkpoint1_20261124/alignment_atlanta.png": "274d07ba8335b44094a6b31c037eedec7cf07cde9bb8f9885ab0e1562a23c091",
+    "deliverables/Scale_Transfer_Checkpoint1_20261124/common_footprint_audit.png": "3ce223be9c7719a3305d84e5c4378bbbbfef08d84f38be3d1edb72f62917546b"
+  },
+  "alignment_conclusion": "Major shoreline/thermal features track; one-pixel uncertainty not resolved; no correction or pass exclusion",
+  "footprint_figure": "Labels and maps legible; blank strict panels correctly show zero support; alternative explicitly not adopted"
+}
